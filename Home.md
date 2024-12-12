@@ -1,0 +1,1 @@
+Welcome to the HugeRTE wiki! Content is following. All contents of this wiki are licensed under the same license as HugeRTE itself.
